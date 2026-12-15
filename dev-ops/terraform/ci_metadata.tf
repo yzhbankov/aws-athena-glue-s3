@@ -7,6 +7,6 @@ SCRIPT
 }
 
 output "ci_metadata_result" {
-  value      = data.external.ci_metadata.result.payload
+  value     = data.external.ci_metadata.result.payload
   sensitive  = false
 }
